@@ -7,4 +7,4 @@ The web application powered by NextJS is brought to the desktop using Tauri. Bas
 language for its performance, safety, and robust type system. To avoid having to design a component library from scratch,
 we are making use of the incredibly popular ShadCN library for React.
 
-- [Contributing](https://github.com/basalt-rs/basalt/wiki/Contributing)
+- [Contributing](Contributing)
